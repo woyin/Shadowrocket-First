@@ -506,7 +506,7 @@
   {
     "name": "🆂🅿🅾🆃🅸🅵🆈 声破天解锁",
     "rawURL": "https://raw.githubusercontent.com/LOWERTOP/Shadowrocket-First/main/Spotify.sgmodule",
-    "description": "会员配置、首页与播放页去广告，集成歌词补全，默认启用双语翻译。支持编辑参数，可以调整歌词部分选项，增加百度翻译开放平台服务以增强翻译成功率。模块的生效需要开启HTTP/2解密。脚本来源：Reukix",
+    "description": "会员配置、首页与播放页去广告，集成歌词补全，默认启用双语翻译。支持编辑参数，可以调整歌词部分选项，增加百度翻译开放平台服务以增强翻译成功率。模块的生效需要开启HTTP/2解密。脚本来源：Reukix。Based on @Reukix v2026.12.24.1",
     "author": {
       "name": "LOWERTOP",
       "url": "https://github.com/LOWERTOP",
@@ -519,7 +519,7 @@
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2FLOWERTOP%2FShadowrocket-First%2Fmain%2FSpotify.sgmodule",
     "isDubious": false,
     "fromMyRepo": true,
-    "_searchKeywords": "🆂🅿🅾🆃🅸🅵🆈 声破天解锁 会员配置、首页与播放页去广告，集成歌词补全，默认启用双语翻译。支持编辑参数，可以调整歌词部分选项，增加百度翻译开放平台服务以增强翻译成功率。模块的生效需要开启http/2解密。脚本来源：reukix lowertop shadowrocket-first"
+    "_searchKeywords": "🆂🅿🅾🆃🅸🅵🆈 声破天解锁 会员配置、首页与播放页去广告，集成歌词补全，默认启用双语翻译。支持编辑参数，可以调整歌词部分选项，增加百度翻译开放平台服务以增强翻译成功率。模块的生效需要开启http/2解密。脚本来源：reukix。based on @reukix v2026.12.24.1 lowertop shadowrocket-first"
   },
   {
     "name": "Spotify Premium",
@@ -1028,7 +1028,7 @@
   {
     "name": "流媒体解锁测试",
     "rawURL": "https://raw.githubusercontent.com/huskydsb/Shadowrocket/main/Sgmodule/%E6%B5%81%E5%AA%92%E4%BD%93%E8%A7%A3%E9%94%81%E6%B5%8B%E8%AF%95.module",
-    "description": "https://streaming.test",
+    "description": "常规流媒体服务解锁查询 · 打开 https://streaming.test 逐个或一键串行检测 38 项服务",
     "author": {
       "name": "huskydsb",
       "url": "https://github.com/huskydsb",
@@ -1041,7 +1041,7 @@
     "installURL": "shadowrocket://install?module=https%3A%2F%2Fraw.githubusercontent.com%2Fhuskydsb%2FShadowrocket%2Fmain%2FSgmodule%2F%25E6%25B5%2581%25E5%25AA%2592%25E4%25BD%2593%25E8%25A7%25A3%25E9%2594%2581%25E6%25B5%258B%25E8%25AF%2595.module",
     "isDubious": false,
     "fromMyRepo": true,
-    "_searchKeywords": "流媒体解锁测试 https://streaming.test huskydsb shadowrocket"
+    "_searchKeywords": "流媒体解锁测试 常规流媒体服务解锁查询 · 打开 https://streaming.test 逐个或一键串行检测 38 项服务 huskydsb shadowrocket"
   },
   {
     "name": "DivineEngine",
